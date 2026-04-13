@@ -1,0 +1,1019 @@
+{
+  "records": [
+    {
+      "LineaNegocio": "AAGP\nAcueducto y Alcantarillado Grandes Prestadores",
+      "KeyResult": "Proyecto de resolución",
+      "ObjetivoGlobal": "ChatBot-Sabia",
+      "FechaRegistro": "--",
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "N/A",
+      "Responsable": "Pedro Fabian Perez",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAGP\nAcueducto y Alcantarillado Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Actualizar Registros de la Matriz  R40",
+      "FechaRegistro": null,
+      "FechaCambioFase": "- Todos los registros de la matriz R40 deben ser actualizados con base en la información contenida en la matriz manual. \n- No deben existir campos sin diligenciar cuando la información esté disponible en la matriz manual. \n",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "N/A",
+      "Responsable": "Manuel Vargas Alfonso",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAGP\nAcueducto y Alcantarillado Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Actualizar Registros de la Matriz  R40",
+      "FechaRegistro": "2026-04-06",
+      "FechaCambioFase": "- Todos los valores registrados en la matriz R40 deben coincidir exactamente con los de la matriz manual.\n- No deben existir diferencias entre los datos de la matriz R40 y la matriz manual después de la actualización.\n- En caso de identificar discrepancias, estas deben ser corregidas antes de finalizar el proceso.\n- Se debe validar que el 100% de los registros comparados sean consistentes entre ambas matrices.",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "N/A",
+      "Responsable": "Manuel Vargas Alfonso",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAGP\nAcueducto y Alcantarillado Grandes Prestadores",
+      "KeyResult": "Resolución Definitiva",
+      "ObjetivoGlobal": "ChatBot-Sabia",
+      "FechaRegistro": "2026-02-01",
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "2026-04-01 00:00:00",
+      "Responsable": "Pedro Fabian Perez",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAGP\nAcueducto y Alcantarillado Grandes Prestadores",
+      "KeyResult": "Resolución Definitiva",
+      "ObjetivoGlobal": "ChatBot-Sabia",
+      "FechaRegistro": "2026-03-29",
+      "FechaCambioFase": "-El banner debe mostrarse en la página principal\n-El botón debe ser visible y funcional\n-Al hacer clic, redirige correctamente a la nueva versión de Sabia\n-El enlace debe estar disponible en diferentes dispositivos (responsive)\n-El botón solo debe dirigir a la versión vigente",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "Por Definir",
+      "Responsable": "Pedro Fabian Perez",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAGP\nAcueducto y Alcantarillado Grandes Prestadores",
+      "KeyResult": "Repositorio de Información misional del dato",
+      "ObjetivoGlobal": "Repositorio de información misional con calidad, gobierno y trazabilidad del dato - Oracle",
+      "FechaRegistro": "2026-02-01",
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Necesidad",
+      "Estado": "Por Definir",
+      "Responsable": "Fernando Jose Gaona",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAGP\nAcueducto y Alcantarillado Grandes Prestadores",
+      "KeyResult": "Implementación Marcos tarifarios",
+      "ObjetivoGlobal": "Implementación SSPD",
+      "FechaRegistro": "2026-02-23",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "N/A",
+      "Responsable": "Fernando Jose Gaona",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAGP\nAcueducto y Alcantarillado Grandes Prestadores",
+      "KeyResult": "Tableros de control",
+      "ObjetivoGlobal": "Tablero Acueducto",
+      "FechaRegistro": "2026-02-20",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "Por Definir",
+      "Responsable": "Jorge Ernesto Benavides",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAGP\nAcueducto y Alcantarillado Grandes Prestadores",
+      "KeyResult": "Simuladores Tarifarios",
+      "ObjetivoGlobal": "Herremienta propuesta",
+      "FechaRegistro": "2026-06-26",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "Por Definir",
+      "Responsable": "Jorge Ernesto Benavides",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAGP\nAcueducto y Alcantarillado Grandes Prestadores",
+      "KeyResult": "Repositorio de Información Sharepoint",
+      "ObjetivoGlobal": "Estructura Equipo Técnico",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "N/A",
+      "Responsable": "Fernando Jose Gaona",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Repositorio de Información Sharepoint",
+      "ObjetivoGlobal": "Estructura Equipo Técnico",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "N/A",
+      "Responsable": "Fernando Jose Gaona",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAGP\nAcueducto y Alcantarillado Grandes Prestadores",
+      "KeyResult": "Repositorio de Información Sharepoint",
+      "ObjetivoGlobal": "Estructura MGPTI",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Yuliana Sanabria Herreño",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Proyecto de resolución",
+      "ObjetivoGlobal": "ChatBot-Sabia",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "00:00:00",
+      "Responsable": "Pedro Fabian Perez",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Extracción ",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "00:00:00",
+      "Responsable": "Pedro Fabian Perez",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Clasificación",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "00:00:00",
+      "Responsable": "Pedro Fabian Perez",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Clasificación",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "00:00:00",
+      "Responsable": "Pedro Fabian Perez",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Clasificación",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "00:00:00",
+      "Responsable": "Pedro Fabian Perez",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Clasificación",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "00:00:00",
+      "Responsable": "Fredy Yarney Romero",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Clasificación",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "00:00:00",
+      "Responsable": "Carlo Jose Cotes",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Duplicados sintaxis",
+      "FechaRegistro": "2026-01-20",
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "2026-02-05 00:00:00",
+      "Responsable": "Jorge Ernesto Benavides",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Duplicados sintaxis",
+      "FechaRegistro": "2026-01-25",
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "2026-02-04 00:00:00",
+      "Responsable": "Jorge Ernesto Benavides",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Tableros de control",
+      "ObjetivoGlobal": "Tablero Aseo",
+      "FechaRegistro": "2026-03-05",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "2026-04-09 00:00:00",
+      "Responsable": "Jorge Ernesto Benavides",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Tableros de control",
+      "ObjetivoGlobal": "Tablero Aseo",
+      "FechaRegistro": "2026-03-05",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "2026-04-09 00:00:00",
+      "Responsable": "Por Definir",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Tableros de control",
+      "ObjetivoGlobal": "Tablero Aseo",
+      "FechaRegistro": "2026-03-05",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "2026-04-09 00:00:00",
+      "Responsable": "Por Definir",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Duplicados sintaxis",
+      "FechaRegistro": "2026-01-20",
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "2026-02-05 00:00:00",
+      "Responsable": "Jorge Ernesto Benavides",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Depuración Matriz de Trabajo manual",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "N/A",
+      "Responsable": "Carlo Jose Cotes",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Respuestas",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "2026-03-27 00:00:00",
+      "Responsable": "Pedro Fabian Perez",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Respuestas",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "2026-03-27 00:00:00",
+      "Responsable": "Pedro Fabian Perez",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Respuestas",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "2026-03-27 00:00:00",
+      "Responsable": "Fredy Yarney Romero",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Respuestas",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "2026-03-27 00:00:00",
+      "Responsable": "Fredy Yarney Romero",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Respuestas",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "2026-03-27 00:00:00",
+      "Responsable": "Fredy Yarney Romero",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Resolución Definitiva",
+      "ObjetivoGlobal": "ChatBot-Sabia",
+      "FechaRegistro": "2026-03-01",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Pedro Fabian Perez",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Implementación Marcos tarifarios",
+      "ObjetivoGlobal": "Implementación SSPD",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Por Definir",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAGP\nAcueducto y Alcantarillado Grandes Prestadores",
+      "KeyResult": "Tableros de control",
+      "ObjetivoGlobal": "Participación Ciudadana",
+      "FechaRegistro": "2026-02-27",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "--",
+      "Responsable": "Jorge Ernesto Benavides",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Tableros de control",
+      "ObjetivoGlobal": "Participación Ciudadana",
+      "FechaRegistro": "2026-02-27",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "--",
+      "Responsable": "Jorge Ernesto Benavides",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Tableros de control",
+      "ObjetivoGlobal": "Participación Ciudadana",
+      "FechaRegistro": "2026-02-20",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "Por Definir",
+      "Responsable": "Jorge Ernesto Benavides",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Proyecto de resolución",
+      "ObjetivoGlobal": "ChatBot-Sabia",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "00:00:00",
+      "Responsable": "Pedro Fabian Perez",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Automatización ",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "00:00:00",
+      "Responsable": "Mario Puentes",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Automatización ",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "00:00:00",
+      "Responsable": "Fredy Yarney Romero",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Automatización ",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "00:00:00",
+      "Responsable": "Fredy Yarney Romero",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Automatización ",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "00:00:00",
+      "Responsable": "Fredy Yarney Romero",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Automatización ",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "00:00:00",
+      "Responsable": "Fredy Yarney Romero",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Automatización ",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Fredy Yarney Romero",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Automatización ",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Fredy Yarney Romero",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Automatización ",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Fredy Yarney Romero",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Extracción ",
+      "FechaRegistro": null,
+      "FechaCambioFase": "--",
+      "FechaEntrega": "Historia de usuario",
+      "Estado": "00:00:00",
+      "Responsable": "Fredy Yarney Romero",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Duplicados sintaxis",
+      "FechaRegistro": "2026-03-05",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "Por Definir",
+      "Responsable": "Jorge Ernesto Benavides",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Duplicados sintaxis",
+      "FechaRegistro": "2026-03-05",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "Por Definir",
+      "Responsable": "Jorge Ernesto Benavides",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Duplicados Semántica (Generacion de Cluster duplicados de datos de la matriz 40)",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Carlo Jose Cotes",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Participación Ciudadana",
+      "ObjetivoGlobal": "Matriz de Participación",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Fabrizio Bolaño Lopez",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Simuladores Tarifarios",
+      "ObjetivoGlobal": "Por Definir",
+      "FechaRegistro": "--",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "--",
+      "Responsable": "Jorge Ernesto Benavides",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Repositorio de Información misional del dato",
+      "ObjetivoGlobal": "Repositorio de información misional con calidad, gobierno y trazabilidad del dato - Oracle",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Fernando Jose Gaona",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Simuladores Tarifarios",
+      "ObjetivoGlobal": "Por Definir",
+      "FechaRegistro": "--",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "--",
+      "Responsable": "Jorge Ernesto Benavides",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "APP-\nAseo Pequeños Prestadores\n",
+      "KeyResult": "Proyecto de resolución",
+      "ObjetivoGlobal": "ChatBot-Sabia",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Fredy Yarney Romero",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "N/A",
+      "KeyResult": "Arquitectura Empresarial",
+      "ObjetivoGlobal": "Proceso/procedimiento/politica",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Maria del Pilar Lugo",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "MGPTI",
+      "KeyResult": "Gobierno de Datos",
+      "ObjetivoGlobal": "Proceso/procedimiento/politica",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Yuliana Sanabria Herreño",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "MGPTI",
+      "KeyResult": "Gobierno de Datos",
+      "ObjetivoGlobal": "PNID",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Fernando Jose Gaona",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "MGPTI",
+      "KeyResult": "Gobierno de Datos",
+      "ObjetivoGlobal": "Proceso/procedimiento/politica",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Fernando Jose Gaona",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "Regulación General",
+      "KeyResult": "Factor de productividad",
+      "ObjetivoGlobal": "Automatizar Factor de productividad ",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Por Definir",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "Regulación General",
+      "KeyResult": "Estudios de costos",
+      "ObjetivoGlobal": "Automatizar Estudios de costos",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Por Definir",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "Regulación General",
+      "KeyResult": "CCU",
+      "ObjetivoGlobal": "Automatizar CCU",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Por Definir",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "Talento Humano",
+      "KeyResult": "Contratación",
+      "ObjetivoGlobal": "Por Definir",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Por Definir",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "Uso y Apropiación",
+      "KeyResult": "Uso y Apropiación",
+      "ObjetivoGlobal": "Adopción en la CRA",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Por Definir",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "Infraestructura y Adopción",
+      "KeyResult": "Infraestructura",
+      "ObjetivoGlobal": "Tecnológica",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "00:00:00",
+      "Responsable": "Fabrizio Bolaño Lopez",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Tableros de control",
+      "ObjetivoGlobal": "Tablero AseoPP",
+      "FechaRegistro": "2026-03-05",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "2026-02-05 00:00:00",
+      "Responsable": "Jorge Ernesto Benavides",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AGP- \nAseo Grandes Prestadores",
+      "KeyResult": "Tableros de control",
+      "ObjetivoGlobal": "Tablero AseoGP",
+      "FechaRegistro": "2026-01-20",
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "2026-02-05 00:00:00",
+      "Responsable": "Jorge Ernesto Benavides",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "AAPP - \nAcueducto y Alcantarillado Pequeños Prestadores",
+      "KeyResult": "Repositorio de Información Sharepoint",
+      "ObjetivoGlobal": "Estructura Equipo Técnico",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "N/A",
+      "Responsable": "Fernando Jose Gaona",
+      "StaleDays": 0,
+      "IsStale": false
+    },
+    {
+      "LineaNegocio": "APP- \nAseo Pequeños Prestadores",
+      "KeyResult": "Repositorio de Información Sharepoint",
+      "ObjetivoGlobal": "Estructura Equipo Técnico",
+      "FechaRegistro": null,
+      "FechaCambioFase": null,
+      "FechaEntrega": null,
+      "Estado": "N/A",
+      "Responsable": "Fernando Jose Gaona",
+      "StaleDays": 0,
+      "IsStale": false
+    }
+  ],
+  "objetivos_stats": {
+    "ChatBot-Sabia": {
+      "total": 7,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Actualizar Registros de la Matriz  R40": {
+      "total": 2,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Repositorio de información misional con calidad, gobierno y trazabilidad del dato - Oracle": {
+      "total": 2,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Implementación SSPD": {
+      "total": 2,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Tablero Acueducto": {
+      "total": 1,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Herremienta propuesta": {
+      "total": 1,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Estructura Equipo Técnico": {
+      "total": 4,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Estructura MGPTI": {
+      "total": 1,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Extracción ": {
+      "total": 2,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Clasificación": {
+      "total": 5,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Duplicados sintaxis": {
+      "total": 5,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Tablero Aseo": {
+      "total": 3,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Depuración Matriz de Trabajo manual": {
+      "total": 1,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Respuestas": {
+      "total": 5,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Participación Ciudadana": {
+      "total": 3,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Automatización ": {
+      "total": 8,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Duplicados Semántica (Generacion de Cluster duplicados de datos de la matriz 40)": {
+      "total": 1,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Matriz de Participación": {
+      "total": 1,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Por Definir": {
+      "total": 3,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Proceso/procedimiento/politica": {
+      "total": 3,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "PNID": {
+      "total": 1,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Automatizar Factor de productividad ": {
+      "total": 1,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Automatizar Estudios de costos": {
+      "total": 1,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Automatizar CCU": {
+      "total": 1,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Adopción en la CRA": {
+      "total": 1,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Tecnológica": {
+      "total": 1,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Tablero AseoPP": {
+      "total": 1,
+      "finalizados": 0,
+      "estancados": 0
+    },
+    "Tablero AseoGP": {
+      "total": 1,
+      "finalizados": 0,
+      "estancados": 0
+    }
+  },
+  "resp_stats": {
+    "Pedro Fabian Perez": {
+      "finalizados": 0,
+      "pendientes": 12,
+      "total": 12
+    },
+    "Manuel Vargas Alfonso": {
+      "finalizados": 0,
+      "pendientes": 2,
+      "total": 2
+    },
+    "Fernando Jose Gaona": {
+      "finalizados": 0,
+      "pendientes": 9,
+      "total": 9
+    },
+    "Jorge Ernesto Benavides": {
+      "finalizados": 0,
+      "pendientes": 15,
+      "total": 15
+    },
+    "Yuliana Sanabria Herreño": {
+      "finalizados": 0,
+      "pendientes": 2,
+      "total": 2
+    },
+    "Fredy Yarney Romero": {
+      "finalizados": 0,
+      "pendientes": 13,
+      "total": 13
+    },
+    "Carlo Jose Cotes": {
+      "finalizados": 0,
+      "pendientes": 3,
+      "total": 3
+    },
+    "Por Definir": {
+      "finalizados": 0,
+      "pendientes": 8,
+      "total": 8
+    },
+    "Mario Puentes": {
+      "finalizados": 0,
+      "pendientes": 1,
+      "total": 1
+    },
+    "Fabrizio Bolaño Lopez": {
+      "finalizados": 0,
+      "pendientes": 2,
+      "total": 2
+    },
+    "Maria del Pilar Lugo": {
+      "finalizados": 0,
+      "pendientes": 1,
+      "total": 1
+    }
+  }
+}
